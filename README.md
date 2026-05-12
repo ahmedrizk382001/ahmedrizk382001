@@ -1,12 +1,12 @@
 # Hi there 👋 , I'm Ahmed Rizk
 
-## I'm a Junior Flutter Developer  
+## I'm a softwate engineer
 
 🔭 I just graduated from the Electronics and Communication department at FEHU
 
-🌱 I’m currently learning mobile application development
+🌱 I’m currently working on SBS
 
-👯 I’m looking to collaborate on Flutter projects
+👯 I’m looking to collaborate on projects
 
 📫 How to reach me: [ahmed.mostafa.rezk2001@gmail.com](mailto:ahmed.mostafa.rezk2001@gmail.com)
 
